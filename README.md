@@ -26,6 +26,19 @@ npx skills add vkopitsa/would-they-buy-skill -g -a '*' -y
 npx skills add vkopitsa/would-they-buy-skill -a claude-code -a codex
 ```
 
+**Claude Code plugin marketplace** (inside Claude Code):
+
+```text
+/plugin install would-they-buy --marketplace vkopitsa/would-they-buy-skill
+```
+
+Or in two steps, which also works on older versions:
+
+```text
+/plugin marketplace add vkopitsa/would-they-buy-skill
+/plugin install would-they-buy@would-they-buy-skill
+```
+
 **Without Node.js** (macOS, Linux, WSL):
 
 ```bash

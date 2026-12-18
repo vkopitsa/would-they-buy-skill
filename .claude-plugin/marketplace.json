@@ -1,0 +1,15 @@
+{
+  "name": "would-they-buy-skill",
+  "description": "Simulated customer research skill for Claude",
+  "owner": {
+    "name": "Vladimir Kopitsa",
+    "url": "https://github.com/vkopitsa"
+  },
+  "plugins": [
+    {
+      "name": "would-they-buy",
+      "source": "./",
+      "description": "Simulated customer research: ask AI personas how they'd react to a product idea and score purchase intent, appeal, price or relevance (SSR method)."
+    }
+  ]
+}

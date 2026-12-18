@@ -1,0 +1,13 @@
+{
+  "name": "would-they-buy",
+  "version": "1.0.0",
+  "description": "Simulated customer research: ask AI personas how they'd react to a product idea and score purchase intent, appeal, price or relevance (SSR method).",
+  "author": {
+    "name": "Vladimir Kopitsa",
+    "url": "https://github.com/vkopitsa"
+  },
+  "homepage": "https://github.com/vkopitsa/would-they-buy-skill",
+  "repository": "https://github.com/vkopitsa/would-they-buy-skill",
+  "license": "MIT",
+  "keywords": ["market-research", "purchase-intent", "concept-testing", "personas", "ssr"]
+}
